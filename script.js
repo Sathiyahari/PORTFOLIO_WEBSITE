@@ -14,14 +14,14 @@ const quickWhatsapp = document.getElementById("quickWhatsapp");
   If you keep this demo number, WhatsApp will still open,
   but the user must choose the contact manually.
 */
-const WHATSAPP_NUMBER = "916382311392";
+const WHATSAPP_NUMBER = "+916382311392";
 
 function getWhatsappUrl(message) {
   const encodedMessage = encodeURIComponent(message);
   const cleanNumber = WHATSAPP_NUMBER.replace(/\D/g, "");
 
   // If demo/empty number is not changed, open WhatsApp share screen.
-  if (!cleanNumber || cleanNumber === "916382311392") {
+  if (!cleanNumber || cleanNumber === "+916382311392") {
     return `https://wa.me/?text=${encodedMessage}`;
   }
 
