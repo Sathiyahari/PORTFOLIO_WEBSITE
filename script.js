@@ -9,19 +9,19 @@ const quickWhatsapp = document.getElementById("quickWhatsapp");
   IMPORTANT:
   Put the real WhatsApp number here.
   Format: country code + number only.
-  Example India: 919876543210
+  Example India: 916382311392
 
   If you keep this demo number, WhatsApp will still open,
   but the user must choose the contact manually.
 */
-const WHATSAPP_NUMBER = "919876543210";
+const WHATSAPP_NUMBER = "916382311392";
 
 function getWhatsappUrl(message) {
   const encodedMessage = encodeURIComponent(message);
   const cleanNumber = WHATSAPP_NUMBER.replace(/\D/g, "");
 
   // If demo/empty number is not changed, open WhatsApp share screen.
-  if (!cleanNumber || cleanNumber === "919876543210") {
+  if (!cleanNumber || cleanNumber === "916382311392") {
     return `https://wa.me/?text=${encodedMessage}`;
   }
 
